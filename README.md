@@ -1,41 +1,28 @@
-# Hi there ! Welcome to my GitHub's profile
+![A hiker overlooking an alpine lake at sunset, drawn in pixel art](./assets/alps.svg)
 
-I'm Marius, a student at CentraleSupélec in Paris-Saclay University.
+# Hi, I’m Marius
 
-## 🔧 Technologies & Tools
+I’m a **software and data engineer** based in Switzerland. When I’m curious about how something works, I try to build it myself. I picked up C by writing a [tiny shell](https://github.com/marius-verdier/own-shell). Emulating a Game Boy in Rust took a few more lines of code.
 
-I'm well-versed in:
+I work with **Python and SQL** to build data pipelines and automate quality checks. On the web, I use **Laravel and AdonisJS** for side projects involving APIs, dashboards and subscription billing. I handle deployments with Terraform, Docker and Kubernetes.
 
-- Programming Languages: C, C++, Rust ;
-- Web Development: HTML, CSS, PHP, JavaScript ;
-- Mobile Development: React Native, Flutter, Swift, Java ;
-- Database Management: MySQL, PostgreSQL.
+### A few things I’ve built
 
-## 🚀 Projects
+<img src="./assets/console.svg" width="22" alt="" align="absmiddle"> **[gbterm](https://github.com/marius-verdier/gbterm)** · My Game Boy emulator runs in a terminal or a desktop window. One [graphics test](https://github.com/marius-verdier/gbterm/blob/main/docs/mooneye.md) checks every pixel of a frame against a reference image.
 
-I present here some projects I worked on or I am working on, alone or with a team:
+<img src="./assets/board.svg" width="22" alt="" align="absmiddle"> **[Kodeck](https://github.com/marius-verdier/kodeck)** · I like leaving `TODO` comments next to the code they refer to. I’m less fond of hunting them down across repositories. Kodeck puts them all on one local Kanban board.
 
-1. [N-Bodies simulation: Simulating n-bodies with both a naive and optimized method](https://github.com/marius-verdier/simulation-n-corps) [03/2023]
-  - Implemented brute-force solution
-  - Implemented Barnes-Hut method in order to optimize code efficiency
-  - Highlighting of the chaotic behaviour of the solutions
+<img src="./assets/chip.svg" width="22" alt="" align="absmiddle"> **Hardware Trojan detection** · Two teammates and I trained models to spot malicious changes to RISC-V processors. With over 20,000 samples from gem5, we had to check that the models weren’t just picking up quirks of the simulator.
 
-2. [Predicting Stocks Behavior with an Agent Based Model (ABM)](https://github.com/marius-verdier/agent-based-model-calibration) [05/2023]
+<img src="./assets/audio.svg" width="22" alt="" align="absmiddle"> **[Swift Denoiser](https://github.com/marius-verdier/swift_denoiser)** · I ported a speech denoising model to Swift so it could filter background noise directly on an iPhone. I also experimented with reducing the model’s memory footprint for live audio.
 
-*Team: [@marius-verdier](https://github.com/marius-verdier), [@edward-lucyszyn](https://github.com/edward-lucyszyn), Pierre Tesio, Mohamed Azahriou, Paul Bastin*
-  - Computed the best coefficients to make the model fit real-world stock changes over the past 10 years.
-  - Analyzed investment strategies employed over the past five decades.
-  - Tested our model with recent data, achieving an accuracy rate of 60%.
-  - Predicting Stocks Behavior: Agent Based Model Calibration
+### Away from the keyboard
 
-3. [Denoiser model implementation in Swift](https://github.com/marius-verdier/swift_denoiser) [07/2024]
-  - Naive implementation in Swift
-  - Modifications to allow real-time use
+I hold a black belt in karate and love hiking and cooking. If you have a favorite trail in Switzerland or a recipe I should try, [I’d love to hear about it](https://www.linkedin.com/in/marius-verdier/).
 
-💬 Let's Connect
+<details>
+<summary>Why a 320 × 72 grid for the banner?</summary>
 
-Connect with me on:
+A Game Boy screen is 160 × 144 pixels. The banner uses the same 23,040 pixels, with a little more room for the Alps.
 
-- [Linkedin](https://www.linkedin.com/in/marius-verdier/)
-
-Happy coding! 🖥️💻
+</details>
